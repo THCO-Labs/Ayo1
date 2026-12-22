@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Calculator | BLA Portal</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">BLA</a>
+    <nav class="nav" aria-label="Primary">
+      <span>Home</span>
+      <span>Services</span>
+      <span>Apply</span>
+      <span>Track Status</span>
+      <span class="active">Calculator</span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <span class="eyebrow">Utilities</span>
+      <h1>Calculator</h1>
+      <p class="lede">A quick, accessible calculator for everyday licence and fee estimates. Type with your keyboard or use the keypad below.</p>
+    </div>
+
+    <div class="layout">
+      <section class="panel calculator" aria-label="Calculator">
+        <div class="display">
+          <div class="expression" id="expression" aria-live="off" aria-label="Current expression"></div>
+          <div class="result placeholder" id="result" role="status" aria-live="polite" aria-atomic="true">0</div>
+        </div>
+
+        <div class="keypad" role="group" aria-label="Calculator keys">
+          <button class="key function" type="button" data-action="clear" aria-label="Clear all">AC</button>
+          <button class="key function" type="button" data-action="backspace" aria-label="Backspace">⌫</button>
+          <button class="key function" type="button" data-action="openParen" aria-label="Open parenthesis">(</button>
+          <button class="key function" type="button" data-action="closeParen" aria-label="Close parenthesis">)</button>
+          <button class="key function" type="button" data-action="percent" aria-label="Percent">%</button>
+
+          <button class="key function" type="button" data-action="sqrt" aria-label="Square root">√</button>
+          <button class="key" type="button" data-action="digit" data-value="7">7</button>
+          <button class="key" type="button" data-action="digit" data-value="8">8</button>
+          <button class="key" type="button" data-action="digit" data-value="9">9</button>
+          <button class="key operator" type="button" data-action="operator" data-value="÷" aria-label="Divide">÷</button>
+
+          <button class="key function" type="button" data-action="square" aria-label="Square">x²</button>
+          <button class="key" type="button" data-action="digit" data-value="4">4</button>
+          <button class="key" type="button" data-action="digit" data-value="5">5</button>
+          <button class="key" type="button" data-action="digit" data-value="6">6</button>
+          <button class="key operator" type="button" data-action="operator" data-value="×" aria-label="Multiply">×</button>
+
+          <button class="key function" type="button" data-action="caret" aria-label="Power">xʸ</button>
+          <button class="key" type="button" data-action="digit" data-value="1">1</button>
+          <button class="key" type="button" data-action="digit" data-value="2">2</button>
+          <button class="key" type="button" data-action="digit" data-value="3">3</button>
+          <button class="key operator" type="button" data-action="operator" data-value="−" aria-label="Subtract">−</button>
+
+          <button class="key function" type="button" data-action="toggleSign" aria-label="Toggle sign">+/−</button>
+          <button class="key" type="button" data-action="digit" data-value="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+          <button class="key operator" type="button" data-action="equals" aria-label="Equals">=</button>
+          <button class="key operator" type="button" data-action="operator" data-value="+" aria-label="Add">+</button>
+        </div>
+      </section>
+
+      <div class="side">
+        <section class="panel history-panel" aria-label="Calculation history">
+          <div class="panel-head">
+            <h2 class="panel-title">History</h2>
+            <button class="text-btn" id="clearHistory" type="button">Clear history</button>
+          </div>
+          <ul class="history-list" id="historyList"></ul>
+          <p class="empty" id="historyEmpty">Your recent calculations will appear here.</p>
+        </section>
+
+        <section class="panel help-panel" aria-label="Keyboard shortcuts">
+          <div class="panel-head">
+            <h2 class="panel-title">Keyboard</h2>
+          </div>
+          <ul class="shortcuts">
+            <li><span>Numbers and operators</span><kbd>0–9 + − * /</kbd></li>
+            <li><span>Calculate</span><kbd>Enter</kbd></li>
+            <li><span>Delete last character</span><kbd>Backspace</kbd></li>
+            <li><span>Clear everything</span><kbd>Esc</kbd></li>
+            <li><span>Parentheses</span><kbd>( )</kbd></li>
+            <li><span>Percent</span><kbd>%</kbd></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <p class="note">This calculator is a general-purpose tool. It does not replace official BLA fee schedules or advice.</p>
+  </main>
+
+<script src="./calculator-core.js"></script>
+<script src="./calculator-input.js"></script>
+<script src="./app.js"></script>
+<script src="./ui.js"></script>
+</body>
+</html>
